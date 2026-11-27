@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://blackbeardbarbershop.vercel.app/sitemap.xml
